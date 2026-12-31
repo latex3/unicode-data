@@ -99,20 +99,22 @@ Data files
 
 The following data files are included here with permission of the
 Unicode Consortium (see below):
-- `UnicodeData.txt`
 - `BidiBrackets.txt`
-- `BidiMirroring.txt`
 - `BidiMirroring-5-1-0.txt`
+- `BidiMirroring.txt`
 - `CaseFolding.txt`
+- `DerivedBidiClass.txt`
 - `EastAsianWidth.txt`
 - `emoji-data.txt`
 - `GraphemeBreakProperty.txt`
 - `LineBreak.txt`
 - `MathClass.txt`
+- `PropertyValueAliases.txt`
 - `PropList.txt`
-- `SpecialCasing.txt`
-- `Scripts.txt`
 - `ScriptExtension.txt`
+- `Scripts.txt`
+- `SpecialCasing.txt`
+- `UnicodeData.txt`
 - `WordBreakProperty.txt`
 
 With the exception of `MathClass.txt`, which is currently not
@@ -218,6 +220,9 @@ Changes
   - Update data files to Unicode release 18.0.0
 - v1.22 (2026-12-30)
   - Automate updates
+  - Update `WordBreakProperty.txt` to Unicode release 18.0.0
+  - Add `DerivedBidiClass.txt`
+  - Add `PropertyValueAliases.txt`
 
 License and permission
 ======================
