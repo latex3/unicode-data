@@ -130,6 +130,14 @@ Requests to include additional Unicode data files in this bundle are
 welcome. Ideally this bundle will act as a single location for all
 Unicode data for use by TeX systems.
 
+To update the files in this repository to their latest versions (which
+should typically be done whenever a new Unicode version is released),
+maintainers can run
+
+```console
+$ l3build update
+```
+
 Issues and improvements
 =======================
 
@@ -208,6 +216,8 @@ Changes
     for upTeX and HiTeX behaviors
 - v1.21 (2026-09-25)
   - Update data files to Unicode release 18.0.0
+- v1.22 (2026-12-30)
+  - Automate updates
 
 License and permission
 ======================
