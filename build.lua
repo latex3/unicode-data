@@ -38,7 +38,7 @@ function tag_hook(tagname)
 end
 
 -- Find and run the build system
-kpse.set_program_name("kpsewhich")
+kpse.set_program_name("texlua", "l3build")
 if not release_date then
   dofile(kpse.lookup("l3build.lua"))
 end
