@@ -99,20 +99,22 @@ Data files
 
 The following data files are included here with permission of the
 Unicode Consortium (see below):
-- `UnicodeData.txt`
 - `BidiBrackets.txt`
-- `BidiMirroring.txt`
 - `BidiMirroring-5-1-0.txt`
+- `BidiMirroring.txt`
 - `CaseFolding.txt`
+- `DerivedBidiClass.txt`
 - `EastAsianWidth.txt`
 - `emoji-data.txt`
 - `GraphemeBreakProperty.txt`
 - `LineBreak.txt`
 - `MathClass.txt`
+- `PropertyValueAliases.txt`
 - `PropList.txt`
-- `SpecialCasing.txt`
-- `Scripts.txt`
 - `ScriptExtension.txt`
+- `Scripts.txt`
+- `SpecialCasing.txt`
+- `UnicodeData.txt`
 - `WordBreakProperty.txt`
 
 With the exception of `MathClass.txt`, which is currently not
@@ -129,6 +131,14 @@ have to be handled through font features.
 Requests to include additional Unicode data files in this bundle are
 welcome. Ideally this bundle will act as a single location for all
 Unicode data for use by TeX systems.
+
+To update the files in this repository to their latest versions (which
+should typically be done whenever a new Unicode version is released),
+maintainers can run
+
+```console
+$ l3build update
+```
 
 Issues and improvements
 =======================
@@ -208,6 +218,11 @@ Changes
     for upTeX and HiTeX behaviors
 - v1.21 (2026-09-25)
   - Update data files to Unicode release 18.0.0
+- v1.22 (2026-12-30)
+  - Automate updates
+  - Update `WordBreakProperty.txt` to Unicode release 18.0.0
+  - Add `DerivedBidiClass.txt`
+  - Add `PropertyValueAliases.txt`
 
 License and permission
 ======================
